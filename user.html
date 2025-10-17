@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>DASHBOARD</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Assistant&family=Carme&family=Open+Sans&family=Raleway&family=Varela&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
+
+    <!-- jQuery UI -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css" />
+
+    <!-- Slick Carousel -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+
+    <!-- DataTables -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min-5.3.css">
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/root.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="bg"></div>
+
+    <section class="sidebar" id="sidebar">
+        <aside>
+            <h2><i class="fa fa-arrow-down" aria-hidden="true"></i><span>
+                    <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                    Menu</span></h2>
+            <ul>
+                <li class="link-nav link-active">
+                    <a href="index.html">
+                        <i class="fa fa-home"></i> <span>Home</span>
+                    </a>
+                </li>
+                <li class="link-nav">
+                    <a href="repoets.html">
+                        <i class="fa fa-chart-bar"></i> <span>Reports</span>
+                    </a>
+                </li>
+                <li class="link-nav">
+                    <a href="user.html">
+                        <i class="fa fa-users"></i> <span>Users</span>
+                    </a>
+                </li>
+                <li class="link-nav">
+                    <a href="#">
+                        <i class="fa fa-cog"></i> <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+
+        </aside>
+    </section>
+
+    <section class="content" id="content">
+        <div class="">
+
+            <div class="d-flex py-4 ">
+                <div class="">
+                    <h1 class="h1-1 px-2">
+                        <i class="fa fa-box" aria-hidden="true"></i>
+                        DASHBOARD
+                    </h1>
+                </div>
+                <button id="toggleBtn" class="toggle-btn px-2">☰</button>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Pages</h5>
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Email</th>
+                                        <th>Phone</th>
+                                        <th>Age</th>
+                                        <th>Country</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Hamza Ali</td>
+                                        <td>hamza@example.com</td>
+                                        <td>+962777111111</td>
+                                        <td>25</td>
+                                        <td>Jordan</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sara Khalid</td>
+                                        <td>sara@example.com</td>
+                                        <td>+201001112222</td>
+                                        <td>30</td>
+                                        <td>Egypt</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Mohammed Ahmad</td>
+                                        <td>m.ahmad@example.com</td>
+                                        <td>+966501234567</td>
+                                        <td>22</td>
+                                        <td>Saudi Arabia</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Lina Hussein</td>
+                                        <td>lina@example.com</td>
+                                        <td>+96171122334</td>
+                                        <td>27</td>
+                                        <td>Lebanon</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Laila Nasser</td>
+                                        <td>laila@example.com</td>
+                                        <td>+212611223344</td>
+                                        <td>23</td>
+                                        <td>Morocco</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Nasser Omar</td>
+                                        <td>nasser@example.com</td>
+                                        <td>+9647712345678</td>
+                                        <td>25</td>
+                                        <td>Iraq</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Omar Nasser</td>
+                                        <td>omar@example.com</td>
+                                        <td>+970599112233</td>
+                                        <td>35</td>
+                                        <td>Palestine</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>&copy; 2025 My Website. All rights reserved.</p>
+        </footer>
+
+    </section>
+
+    <!-- JS Libraries -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+    <!-- Bootstrap Bundle -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min-5.3.js"></script>
+
+    <!-- Custom Script -->
+    <script src="assets/js/script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const links = document.querySelectorAll(".link-nav a");
+            let currentPage = window.location.pathname.split("/").pop();
+
+            // لو الصفحة الرئيسية بدون ملف، اعتبرها index.html
+            if (currentPage === "") {
+                currentPage = "index.html";
+            }
+
+            links.forEach(link => {
+                const linkPage = link.getAttribute("href");
+
+                if (linkPage === currentPage) {
+                    link.parentElement.classList.add("link-active");
+                } else {
+                    link.parentElement.classList.remove("link-active");
+                }
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>

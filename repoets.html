@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>DASHBOARD</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Assistant&family=Carme&family=Open+Sans&family=Raleway&family=Varela&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons/css/flag-icons.min.css">
+
+    <!-- jQuery UI -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css" />
+
+    <!-- Slick Carousel -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+
+    <!-- DataTables -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css" />
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min-5.3.css">
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/root.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/repoets.css">
+</head>
+
+<body>
+
+
+    <div class="bg"></div>
+
+    <section class="sidebar" id="sidebar">
+        <aside>
+            <h2><i class="fa fa-arrow-down" aria-hidden="true"></i><span>
+                    <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                    Menu</span></h2>
+            <ul>
+                <li class="link-nav link-active">
+                    <a href="index.html">
+                        <i class="fa fa-home"></i> <span>Home</span>
+                    </a>
+                </li>
+                <li class="link-nav">
+                    <a href="repoets.html">
+                        <i class="fa fa-chart-bar"></i> <span>Reports</span>
+                    </a>
+                </li>
+                <li class="link-nav">
+                    <a href="user.html">
+                        <i class="fa fa-users"></i> <span>Users</span>
+                    </a>
+                </li>
+                <li class="link-nav">
+                    <a href="#">
+                        <i class="fa fa-cog"></i> <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+
+        </aside>
+    </section>
+
+    <section class="content" id="content">
+
+        <div class="">
+
+            <div class="d-flex py-4 ">
+                <div class="">
+                    <h1 class="h1-1 px-2">
+                        <i class="fa fa-box" aria-hidden="true"></i>
+                        DASHBOARD
+                    </h1>
+                </div>
+                <button id="toggleBtn" class="toggle-btn px-2">☰</button>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>User</h6>
+                                <i class="fa fa-user i-card" aria-hidden="true"></i>
+                            </div>
+                            <div class="card-text">
+                                <h5 class="mb-2">
+                                    15,000
+                                    <span class="span-1">+10%</span>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>New Users </h6>
+                                <i class="fa i-card fa-users"></i>
+                            </div>
+                            <div class="card-text">
+                                <h5 class="mb-2">
+                                    700
+                                    <span class="span-2">-5%</span>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>Sessions</h6>
+                                <i class="fa-solid fa-clock i-card"></i>
+                            </div>
+                            <div class="card-text">
+                                <h5 class="mb-2">
+                                    1,721
+                                    <span class="span-1">+5%</span>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="card-title">
+                                <h6>Pages/Session </h6>
+                                <i class="fa fa-image i-card" aria-hidden="true"></i>
+                            </div>
+                            <div class="card-text">
+                                <h5 class="mb-2">2.9
+                                    <span class="span-2">-5%</span>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="box">
+                        <h4 class="h4-1">Sales overview</h4>
+                        <p class="pr-1">4% more in 2021</p>
+                        <div class="salesChart">
+                            <canvas id="salesChart" width="400" height="200"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5 box d-flex">
+                    <div class="box-1">
+                        <h4 class="h4-1">Referrals</h4>
+                        <div class="box-2 d-flex align-items-center">
+                            <div class="trafficChart d-flex align-items-center">
+                                <canvas id="trafficChart" class="d-flex align-items-center"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card p-3 box-1">
+                        <div class="card-body">
+                            <div class="card-title py-3 ps-3">
+                                <h5>Progress Track</h5>
+                            </div>
+                            <ul class="list-group list-group-flush">
+
+                                <li class="list-group-item d-flex align-items-center mb-3 progress-track">
+                                    <i class="fa-solid fa-diamond text-primary me-2"></i>
+                                    <div class="flex-grow-1">
+                                        <span>Project Alpha</span>
+                                        <div class="progress" style="height: 4px;">
+                                            <div class="progress-bar bg-primary" style="width: 20%;"></div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">20%</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-center mb-3 progress-track">
+                                    <i class="fa-solid fa-circle-nodes text-danger me-2"></i>
+                                    <div class="flex-grow-1">
+                                        <span>Argon Design System</span>
+                                        <div class="progress" style="height: 4px;">
+                                            <div class="progress-bar bg-danger" style="width: 40%;"></div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">40%</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-center mb-3 progress-track">
+                                    <i class="fa-brands fa-spotify text-success me-2"></i>
+                                    <div class="flex-grow-1">
+                                        <span>VueJs Now UI Kit PRO</span>
+                                        <div class="progress" style="height: 4px;">
+                                            <div class="progress-bar bg-success" style="width: 90%;"></div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">90%</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-center progress-track">
+                                    <i class="fa-brands fa-bootstrap me-2"></i>
+                                    <div class="flex-grow-1">
+                                        <span>Soft UI Dashboard</span>
+                                        <div class="progress" style="height: 4px;">
+                                            <div class="progress-bar bg-info" style="width: 65%;"></div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">65%</span>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-6">
+
+                    <div class="card p-3">
+                        <div class="card-body">
+                            <div class="card-title py-3 ps-3">
+                                <h5>Social</h5>
+                            </div>
+                            <ul class="list-group list-group-flush">
+
+                                <li class="list-group-item d-flex align-items-center mb-3 progress-track">
+                                    <div class="flex-grow-1 social">
+                                        <span>Facebook</span>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar bg-dark" style="width: 59%;border-radius: 50px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">59%</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-center mb-3 progress-track">
+                                    <div class="flex-grow-1 social">
+                                        <span>Twitter</span>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar bg-dark" style="width: 80%;border-radius: 50px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">80%</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-center mb-3 progress-track">
+                                    <div class="flex-grow-1 social">
+                                        <span>Reddit</span>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar bg-dark" style="width: 20%;border-radius: 50px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">20%</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-center mb-3 progress-track">
+                                    <div class="flex-grow-1 social">
+                                        <span>Youtube</span>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar bg-dark" style="width: 35%;border-radius: 50px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">35%</span>
+                                </li>
+                                <li class="list-group-item d-flex align-items-center mb-3 progress-track">
+                                    <div class="flex-grow-1 social">
+                                        <span>Slack</span>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar bg-dark" style="width: 70%;border-radius: 50px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="ms-2 fw-bold">70%</span>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+
+
+                </div>
+                <div class="col-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Pages</h5>
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Page</th>
+                                        <th>Page Views</th>
+                                        <th>Avg. Time</th>
+                                        <th>Bounce Rate</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1/bits</td>
+                                        <td>345</td>
+                                        <td>00:17:07</td>
+                                        <td>40.91%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2/pages/argon-dashboard</td>
+                                        <td>520</td>
+                                        <td>00:23:13</td>
+                                        <td>30.14%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3/pages/soft-ui-dashboard</td>
+                                        <td>122</td>
+                                        <td>00:03:10</td>
+                                        <td>54.10%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>4/bootstrap-themes</td>
+                                        <td>1,900</td>
+                                        <td>00:30:42</td>
+                                        <td>20.93%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>5/react-themes</td>
+                                        <td>1,442</td>
+                                        <td>00:31:50</td>
+                                        <td>34.98%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>6/product/argon-dashboard-angular</td>
+                                        <td>201</td>
+                                        <td>00:12:42</td>
+                                        <td>21.40%</td>
+                                    </tr>
+                                    <tr>
+                                        <td>7/product/material-dashboard-pro</td>
+                                        <td>2,115</td>
+                                        <td>00:50:11</td>
+                                        <td>34.98%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="">
+            <p class="mb-1">&copy; 2025 My Website. All rights reserved.</p>
+        </footer>
+
+    </section>
+
+
+    <!-- JS Libraries -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+    <!-- Bootstrap Bundle -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min-5.3.js"></script>
+
+    <!-- Custom Script -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/repoets.js"></script>
+
+
+</body>
+
+</html>
